@@ -10,4 +10,4 @@ Se analiza el comportamiento de la señal modulada en diferentes escenarios como
 
 También se realiza un análisis en el dominio del tiempo y de la frecuencia.
 
-Autor: TU NOMBRE
+Autor: Melanie Perea
