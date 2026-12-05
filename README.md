@@ -1,17 +1,1 @@
-Modulación en Amplitud (AM)
-Este proyecto implementa un sistema de modulación AM usando Python.
-
-Objetivos
-Generar una señal de mensaje.
-Implementar una señal AM.
-Analizar los efectos del ruido.
-Analizar la atenuación.
-Analizar la distorsión.
-Observar el espectro de frecuencia.
-Herramientas utilizadas
-Python
-NumPy
-Matplotlib
-SciPy
-Autor
-Melanie Perea
+<img width="2131" height="2268" alt="image" src="https://github.com/user-attachments/assets/fd659f0e-b7fe-4eb8-be32-534350b4000b" />
